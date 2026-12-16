@@ -78,11 +78,11 @@ The app runs on http://localhost:5173.
 ## Screenshots
 | Desktop | Mobile |
 |---|---|
-| ![Desktop list](docs/desktop-list.png) | ![Mobile view](docs/mobile.png) |
+| ![Desktop list](docs\desktop-view.png) | ![Mobile view](docs\mobile-view.jpg) |
 
 | Add patient form | Delete confirmation |
 |---|---|
-| ![Add form](docs/add-form.png) | ![Delete confirmation](docs/delete-confirm.png) |
+| ![Add form](docs\add-patient.png) | ![Delete confirmation](docs\delete-dailoge-box.png) |
 
 ## Project Structure
 ```
